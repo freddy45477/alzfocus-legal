@@ -3,52 +3,589 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AlzFocus — Legal</title>
+<title>AlzFocus — Legal Documents</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, Arial, sans-serif; background: #f5f5f5; color: #333; }
-  header { background: #1a0a3c; color: white; padding: 20px; text-align: center; }
-  header h1 { font-size: 24px; margin-bottom: 4px; }
-  header p { font-size: 13px; opacity: 0.8; }
-  nav { display: flex; background: #2a1a5c; }
-  nav a { flex: 1; text-align: center; padding: 14px; color: white; text-decoration: none; font-size: 14px; font-weight: 600; }
-  nav a:hover, nav a.active { background: #CAC0D8; color: #1a0a3c; }
-  .content { max-width: 800px; margin: 0 auto; padding: 30px 20px; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; background: #f8f7fc; color: #2d2d2d; line-height: 1.7; }
+  
+  header { background: linear-gradient(135deg, #1a0a3c, #2a1a5c); color: white; padding: 40px 20px; text-align: center; }
+  header .logo { font-size: 40px; margin-bottom: 8px; }
+  header h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+  header p { font-size: 14px; opacity: 0.8; }
+  
+  nav { background: white; border-bottom: 2px solid #e8e4f0; display: flex; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  nav button { flex: 1; padding: 16px; border: none; background: none; font-size: 14px; font-weight: 600; color: #666; cursor: pointer; transition: all 0.2s; border-bottom: 3px solid transparent; }
+  nav button:hover { color: #1a0a3c; background: #f8f7fc; }
+  nav button.active { color: #1a0a3c; border-bottom-color: #CAC0D8; background: #f8f7fc; }
+  
+  .container { max-width: 860px; margin: 0 auto; padding: 40px 24px; }
+  
+  .doc-header { background: white; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px; border-left: 5px solid #CAC0D8; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .doc-header h2 { font-size: 22px; color: #1a0a3c; margin-bottom: 6px; }
+  .doc-header .date { font-size: 13px; color: #888; }
+  
+  .content-card { background: white; border-radius: 12px; padding: 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  
+  h2 { font-size: 16px; font-weight: 700; color: #1a0a3c; margin: 28px 0 10px; padding: 10px 16px; background: #f0edf8; border-radius: 8px; border-left: 4px solid #CAC0D8; }
+  h3 { font-size: 14px; font-weight: 700; color: #444; margin: 20px 0 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+  p { font-size: 14px; color: #444; margin: 8px 0; }
+  ul { margin: 8px 0 12px 20px; }
+  li { font-size: 14px; color: #444; margin: 4px 0; }
+  
+  .alert { background: #fff3cd; border: 1px solid #ffc107; border-radius: 8px; padding: 14px 18px; margin: 16px 0; font-size: 13px; color: #856404; }
+  
   .section { display: none; }
   .section.active { display: block; }
-  p { margin: 10px 0; line-height: 1.7; font-size: 14px; }
-  h2 { color: #1a0a3c; margin: 20px 0 10px; font-size: 16px; }
-  footer { text-align: center; padding: 20px; color: #999; font-size: 12px; }
+  
+  footer { text-align: center; padding: 32px 20px; color: #999; font-size: 13px; border-top: 1px solid #e8e4f0; margin-top: 40px; background: white; }
+  footer a { color: #CAC0D8; text-decoration: none; }
+  footer .badge { display: inline-block; background: #f0edf8; border-radius: 20px; padding: 6px 16px; margin: 8px 4px; font-size: 12px; color: #1a0a3c; }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>◈ AlzFocus</h1>
-  <p>Connecting families, one moment at a time.</p>
+  <div class="logo">◈</div>
+  <h1>AlzFocus, LLC</h1>
+  <p>Legal Documents — Privacy Policy & Terms of Use</p>
 </header>
+
 <nav>
-  <a href="#" class="active" onclick="show('privacy', this)">Privacy Policy</a>
-  <a href="#" onclick="show('terms', this)">Terms of Use</a>
+  <button class="active" onclick="show('privacy', this)">🔒 Privacy Policy</button>
+  <button onclick="show('terms', this)">📋 Terms of Use</button>
 </nav>
-<div class="content">
+
+<div class="container">
+
+  <!-- PRIVACY POLICY -->
   <div id="privacy" class="section active">
-    <p>Privacy Policy for AlzFocus, LLC </p><p>Effective Date: May 24, 2026 </p><p>Welcome to AlzFocus, LLC (“AlzFocus,” “we,” “our,” or “us”). This Privacy Policy describes <br>how AlzFocus collects, uses, stores, processes, protects, and discloses information when users <br>access or use the AlzFocus mobile application and related services (collectively, the “Services”). </p><p>AlzFocus is designed to help users organize memories, photos, videos, schedules, reminders, and <br>related personal content for themselves and individuals with whom they voluntarily share access. </p><p>By downloading, installing, accessing, or using AlzFocus, you acknowledge that you have read, <br>understood, and agreed to this Privacy Policy and consent to the collection, use, storage, and <br>disclosure of information as described herein.  </p><p>THIS IS A LEGALLY BINDING AGREEMENT. READ IT CAREFULLY. IF YOU DO NOT <br>AGREE TO THESE TERMS, DO NOT DOWNLOAD, ACCESS, OR USE THE ALZFOCUS <br>APPLICATION. </p><p>1. Information We Collect </p><p>AlzFocus collects information voluntarily provided by users, along with limited technical and <br>operational information necessary to provide, maintain, secure, and improve the Services. </p><p>1.1 User-Provided Information </p><p>Users may voluntarily upload, create, store, organize, or manage information within the Services, <br>including but not limited to: </p><p>•  Photos and images <br>•  Videos  <br>•  Memories and journal entries  <br>•  Personal notes  <br>•  Calendar events  <br>•  Schedules and reminders  <br>•  Names and profile information  <br>•  Shared family content  <br>•  Organizational and planning information  </p><p>All information submitted to AlzFocus is entered solely at the discretion and responsibility of the <br>user. </p><p> <br>AlzFocus does not independently verify the accuracy, completeness, legality, reliability, or <br>validity of user-submitted information. </p><p>Users acknowledge that information entered into the Services — including, reminders, <br>caregiving notes, schedules, and shared content — may contain errors, omissions, inaccuracies, <br>or outdated information. </p><p>1.2 Account and Registration Information </p><p>If account registration is enabled, AlzFocus may collect: </p><p>•  Full name  <br>•  Email address  <br>•  Username <br>•  Password <br>•  Age <br>•  Relationship Statuses <br>•  Authentication credentials  <br>•  Subscription status  <br>•  Account preferences  </p><p>1.3 Shared Access Information </p><p>AlzFocus may allow users to invite family members, caregivers, friends, or other individuals to <br>access shared content and collaborative features on a send-accept basis.  </p><p>Shared users may be able to: </p><p>•  View shared content  <br>•  Upload content  <br>•  Edit reminders or schedules  <br>•  Participate in collaborative caregiving features  </p><p>Users are solely responsible for determining what information they share and with whom they <br>share it. </p><p>AlzFocus does not independently verify: </p><p>•  Familial relationships  <br>•  Caregiver status  <br>•  Guardianship  </p><p> <br> <br>Identity accuracy  </p><p>• <br>•  Legal authority  <br>•  The legitimacy of invitations or invited participants  </p><p>Users acknowledge that invited individuals may not be who they claim to be and that AlzFocus <br>does not guarantee the identity, authority, trustworthiness, or intentions of any participant <br>granted shared access. </p><p>1.4 Revocation of Shared Access </p><p>Users may revoke shared access permissions for family members, caregivers, friends, or other <br>invited participants at any time through available account or sharing settings. </p><p>When shared access is revoked, affected users may lose access to future synchronized content <br>and updates associated with the shared account or shared materials. However, content that has <br>already been accessed, downloaded, or stored by invited users may persist on their devices or <br>accounts and may no longer be subject to control or deletion by AlzFocus. </p><p>To the extent permitted by law, AlzFocus is not responsible for the independent retention, <br>redistribution, or further sharing of content by invited users outside of the Services </p><p>1.5 In-App Purchases </p><p>AlzFocus may offer subscriptions or premium functionality through Apple’s In-App Purchase <br>system. </p><p>Payment transactions are processed directly by Apple. AlzFocus does not collect or store <br>complete payment card or banking information. </p><p>We may receive limited transaction-related information including: </p><p>•  Purchase confirmations  <br>•  Subscription status  <br>•  Transaction identifiers  <br>•  Renewal status  </p><p>Use of Apple’s payment systems is subject to Apple’s applicable terms and privacy practices. </p><p>Subscriptions are automatically renewed unless canceled at least 48 hours before the end of the <br>current billing period. Users may manage and cancel subscriptions through their Apple ID <br>account settings. </p><p> <br> <br>1.6 Automatically Collected Information </p><p>When users access or use the Services, certain technical information may be collected <br>automatically, including: </p><p>•  Device type and model  <br>•  Operating system version  <br>•  App version  <br>IP address  <br>• <br>•  Device identifiers  <br>•  Crash reports  <br>•  Diagnostic information  <br>•  General usage analytics  <br>•  Notification preferences  </p><p>This information is collected solely for operational, security, maintenance, analytics, and <br>improvement purposes. </p><p>2. How Information Is Collected </p><p>Information may be collected through: </p><p>•  User uploads and submissions  <br>•  User interaction with app features  <br>•  Device permissions granted by the user  <br>•  Apple platform services  <br>•  Diagnostic and analytics technologies  <br>•  Subscription systems  </p><p>3. How We Use Information </p><p>AlzFocus may use collected information to: </p><p>•  Operate and maintain the Services  <br>•  Store and organize user content  <br>•  Enable collaborative sharing features  <br>•  Synchronize information across devices  <br>•  Deliver reminders and notifications  </p><p> <br> <br> <br>Improve functionality and performance  </p><p>• <br>•  Monitor reliability and security  <br>•  Respond to support inquiries  <br>•  Process subscriptions and in-app purchases  <br>•  Comply with legal obligations  </p><p>4. Health, Medication, and Medical <br>Disclaimer </p><p>IMPORTANT MEDICAL DISCLAIMER </p><p>ALZFOCUS IS NOT A HEALTHCARE PROVIDER, MEDICAL DEVICE, EMERGENCY <br>MONITORING SERVICE, PHARMACY SYSTEM, CLINICAL MONITORING SERVICE, <br>DIAGNOSTIC TOOL, OR TREATMENT PLATFORM. </p><p>AlzFocus does not recommend or encourage the implementation of medical related data. <br>AlzFocus is not a medical based app and does not confirm the validity and correctness of <br>submitted medical related data. Any medical information submitted is done so with the user <br>assuming all risk. </p><p>AlzFocus: </p><p>•  Does not provide medical advice  <br>•  Does not diagnose conditions  <br>•  Does not prescribe medications  <br>•  Does not monitor health conditions  <br>•  Does not provide treatment recommendations  <br>•  Does not prevent, cure, or treat diseases  <br>•  Does not verify medication schedules or dosages  <br>•  Does not verify the accuracy of user-entered medical information  </p><p>The Services are not intended for any medical or medication purposes and are solely optional <br>organizational and convenience tools. </p><p>Users should always consult qualified physicians, pharmacists, caregivers, or other licensed <br>healthcare professionals regarding medications, treatments, diagnoses, emergencies, or <br>healthcare decisions. </p><p> <br> <br>4.1 NON – RECOMMENDED Medication Information <br>Implementation </p><p>AlzFocus DOES NOT RECOMMEND THE IMPLEMENTATION OF ANY MEDICAL <br>INFORMATION </p><p>•  Medication inputs entered by users may be incorrect, incomplete, outdated, dangerous, or </p><p>improperly configured  </p><p>•  AlzFocus does not validate medication names, dosages, schedules, interactions, timing, </p><p>or medical appropriateness  </p><p>•  Notifications may be delayed, duplicated, interrupted, malfunction, or never arrive  <br>•  Users must not rely on AlzFocus for medication adherence, emergency care, medical </p><p>supervision, or life-sustaining activities  </p><p>AlzFocus does not recommend, encourage, or support reliance on medication reminder <br>functionality for medical treatment purposes. </p><p>Users assume all risks associated with entering, storing, viewing, sharing, or relying upon <br>medication-related information within the Services. </p><p>4.2 Emergency Situations </p><p>AlzFocus is not monitored in real time and must not be used for: </p><p>•  Medical emergencies  <br>•  Emergency response  <br>•  Crisis intervention  <br>•  Monitoring dangerous conditions  <br>•  Time-sensitive healthcare decisions  </p><p>If you believe someone is experiencing a medical emergency, contact emergency services or a <br>licensed healthcare provider immediately. </p><p>4.3 No HIPAA Coverage </p><p>AlzFocus is not a “covered entity” or “business associate” under the Health Insurance Portability <br>and Accountability Act (“HIPAA”) unless expressly stated otherwise in writing. </p><p>Users should not assume that information stored in AlzFocus receives HIPAA protections. </p><p> <br> <br>5 Apple Face ID and Device Biometric Authentication </p><p>AlzFocus may support optional biometric authentication features provided through Apple iOS, <br>including Face ID or Touch ID. </p><p>These authentication features are provided and processed through Apple’s device-level biometric <br>frameworks and security systems. </p><p>Biometric authentication using Apple Face ID or Touch ID is processed locally by Apple on the <br>user’s device. </p><p>AlzFocus does not collect, receive, store, access, or retain: </p><p>•  Raw facial scans used by Apple Face ID  <br>•  Apple biometric templates  <br>•  Apple Secure Enclave biometric data  <br>•  Fingerprint data used by Apple Touch ID  </p><p>AlzFocus only receives confirmation from the operating system indicating whether <br>authentication succeeded or failed. </p><p>Users acknowledge and agree that: </p><p>•  Biometric authentication systems are not infallible  <br>•  Authentication failures may occur  <br>•  False positives or false negatives may occur  <br>•  Unauthorized device access may still occur  <br>•  Authorized users may occasionally be denied access  <br>•  Device compromise, operating system issues, environmental conditions, or third-party </p><p>failures may impact authentication reliability  </p><p>Biometric authentication is provided solely as a convenience feature and is not guaranteed to <br>prevent unauthorized access. </p><p>Users remain responsible for securing their devices, credentials, and account access permissions. </p><p>6. User Content and Ownership </p><p>Users retain ownership of content uploaded to AlzFocus. </p><p> <br> <br>However, users grant AlzFocus a limited license to host, process, store, synchronize, display, and <br>transmit content solely as necessary to operate the Services. </p><p>Users are solely responsible for: </p><p>•  The legality of uploaded content  <br>•  Accuracy of submitted information  <br>•  Permissions to share content  <br>•  Sharing decisions  <br>•  Managing invited-user access  </p><p>Users may not upload content that: </p><p>Infringes intellectual property or privacy rights  </p><p>•  Violates applicable laws  <br>• <br>•  Contains malicious software  <br>• </p><p>Is fraudulent, abusive, harassing, defamatory, obscene, or unlawful  </p><p>AlzFocus may remove or restrict content where reasonably necessary to protect users, comply <br>with law, or enforce policies. </p><p>By uploading images containing facial imagery, users represent and warrant that they have <br>obtained any legally required notice, authorization, or consent from affected individuals. </p><p>7. Shared Access Risks </p><p>Users acknowledge that shared-access functionality inherently involves privacy and security <br>risks. </p><p>Any invited participant may potentially: </p><p>•  View sensitive information  <br>•  Download content  <br>•  Retain screenshots or copies  <br>•  Redistribute information outside the Services  </p><p>Even after access is revoked, previously accessed content may remain stored on third-party <br>devices. </p><p>To the maximum extent permitted by law, AlzFocus is not responsible for misuse, redistribution, <br>disclosure, retention, or unauthorized sharing of information by invited users or third parties. </p><p> <br> <br>8. Disclosure of Information </p><p>AlzFocus does not sell personal information for advertising purposes. </p><p>Information may be disclosed only: </p><p>•  To service providers assisting operation of the Services  <br>•  To comply with legal obligations  <br>•  To protect rights, users, or security  <br>•  During mergers, acquisitions, financing transactions, or business transfers  </p><p>Service providers may include cloud hosting providers, security measures, analytics vendors, <br>authentication providers, customer support tools, and notification delivery services. </p><p>9. Data Storage, Security, and Risk <br>Acknowledgment </p><p>AlzFocus implements commercially reasonable administrative, technical, and organizational <br>safeguards intended to protect information. </p><p>However, users acknowledge and agree that: </p><p>•  No electronic system can be guaranteed fully secure  <br>•  Unauthorized access may occur  <br>•  Data breaches may occur  <br>•  Data leaks may occur  <br>•  Shared content may be exposed  <br>•  Data may be corrupted, lost, deleted, intercepted, or unavailable  <br>•  Cloud systems and third-party infrastructure providers may experience failures  <br>•  Software bugs, synchronization issues, outages, or infrastructure failures may impact data </p><p>integrity or accessibility  </p><p>By downloading or using the Services, users knowingly assume and accept these risks. </p><p>To the fullest extent permitted by law, AlzFocus disclaims liability arising from unauthorized <br>access, breaches, leaks, data loss, corruption, deletion, transmission failures, authentication <br>failures, or service interruptions. </p><p>Users are responsible for maintaining independent backups of important information. </p><p> <br> <br>Users are responsible for: </p><p>•  Maintaining the confidentiality of account credentials  <br>•  Securing their devices  <br>•  Managing shared-user permissions  <br>•  Reviewing access granted to family members, caregivers, friends, or connected accounts  </p><p>9.1 Biometric Security Limitations </p><p>Users acknowledge that biometric authentication systems, including Apple Face ID or Touch ID, <br>may be vulnerable to: </p><p>•  Unauthorized device access  <br>•  Device compromise  <br>•  Software vulnerabilities  <br>•  Hardware failures  <br>•  Third-party platform failures  <br>•  Authentication inaccuracies  </p><p>AlzFocus does not guarantee the security or reliability of biometric authentication systems and <br>disclaims liability arising from unauthorized access related to biometric authentication <br>functionality to the fullest extent permitted by law. </p><p>In the event of a data security incident, AlzFocus may provide notifications as required by <br>applicable law. </p><p>10. Notifications and Device Permissions </p><p>AlzFocus may request permissions for: </p><p>•  Notifications  <br>•  Photos  <br>•  Camera access  <br>•  Calendar access  <br>•  Storage access  </p><p>Notifications and reminders are provided on a best-effort basis only. </p><p>Delivery of notifications depends on numerous systems and conditions outside AlzFocus’s <br>control, including: </p><p> <br> <br>•  Apple notification services  <br>•  Device operating systems  <br>•  Connectivity  <br>•  Battery settings  <br>•  Background refresh permissions  <br>•  User settings  <br>•  Cloud synchronization systems  </p><p>Notifications are not guaranteed to be accurate, timely, or appear at all. </p><p>11. Data Retention and Deletion </p><p>AlzFocus retains information only as reasonably necessary to: </p><p>•  Provide the Services  <br>•  Maintain accounts  <br>•  Comply with legal obligations  <br>•  Resolve disputes  <br>•  Enforce agreements <br>•  Fulfill operating purposes </p><p>Users may request deletion of information subject to operational or legal retention requirements. </p><p>Deleted information may temporarily persist in backups, caches, logs, or archived systems. </p><p>12. Analytics and Diagnostics </p><p>AlzFocus may use analytics and crash-reporting technologies to improve functionality, <br>performance, reliability, and security. </p><p>Collected analytics information may include: </p><p>•  Session activity  <br>•  Error reports  <br>•  Device characteristics  <br>•  Feature interactions  <br>•  Performance metrics  </p><p>Analytics are used solely for internal operational purposes and not for advertising. </p><p> <br> <br>User-uploaded photos, videos, and memory data are not used to train generalized artificial <br>intelligence or advertising systems. </p><p>13. Children’s Privacy </p><p>AlzFocus is not intended for children under 13 years of age. </p><p>We do not knowingly collect personal information from children under 13. </p><p>If we discover such information has been collected, we may delete it. </p><p>14. International Users </p><p>Users accessing the Services outside the United States acknowledge that information may be <br>transferred to and processed in the United States or other jurisdictions with different privacy <br>laws. </p><p>15. User Rights and Choices </p><p>Depending on applicable law and jurisdiction, users may have the right to: </p><p>•  Access personal information  <br>•  Request correction of inaccurate information  <br>•  Request deletion of personal information  <br>•  Request information regarding data practices  <br>•  Withdraw permissions previously granted  </p><p>Requests may be submitted using the contact information listed below. </p><p>We may require verification of identity before fulfilling certain requests. </p><p>15.1 Account Deletion </p><p> <br> <br> <br> <br> <br>Users may request deletion of their AlzFocus account and associated personal information at any <br>time through in-app settings or by contacting support. <br>Certain information may be retained where required for: </p><p>•  Legal compliance  <br>•  Fraud prevention  <br>•  Security purposes  <br>•  Dispute resolution  <br>•  Enforcement of agreements  </p><p>Deletion requests will be processed within a reasonable timeframe consistent with applicable <br>law. </p><p>16. Disclaimer of Warranties </p><p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICES ARE PROVIDED <br>“AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND. </p><p>ALZFOCUS DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, <br>STATUTORY, OR OTHERWISE, INCLUDING WARRANTIES OF: </p><p>•  MERCHANTABILITY  <br>•  FITNESS FOR A PARTICULAR PURPOSE  <br>•  NON-INFRINGEMENT  <br>•  ACCURACY  <br>•  RELIABILITY  <br>•  AVAILABILITY  <br>•  SECURITY  <br>•  ERROR-FREE OPERATION  </p><p>WE DO NOT GUARANTEE THAT: </p><p>•  THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE  <br>•  DATA WILL NOT BE LOST OR CORRUPTED  <br>•  REMINDERS OR NOTIFICATIONS WILL FUNCTION PROPERLY  <br>•  SHARED CONTENT WILL REMAIN PRIVATE OR SECURE  </p><p>USE OF THE SERVICES IS AT YOUR SOLE RISK. </p><p>17. Apple App Store Compliance </p><p>AlzFocus complies with applicable Apple App Store policies and requirements relating to: </p><p> <br> <br>•  User privacy  <br>•  Data transparency  <br>•  Consent requirements  <br>•  Biometric authentication disclosures  <br>• <br>•  Notification permissions  <br>•  Account management  <br>•  Permission disclosures </p><p>In-app purchases  </p><p>Users may also review Apple’s privacy practices through Apple’s platforms and settings. </p><p>18. Changes to This Privacy Policy </p><p>AlzFocus reserves the right to modify or update this Privacy Policy at any time. </p><p>Updated policies may be posted within the app, on our website, or communicated through <br>notifications or email. </p><p>Continued use of the Services after changes become effective constitutes acceptance of the <br>revised policy. </p><p>19. Contact Information </p><p>AlzFocus Support </p><p>Email: AlzFocusApp@gmail.com </p><p>Website: AlzFocus.com </p><p>20. California Privacy Notice </p><p>California residents may have additional rights under applicable law, including rights related to: </p><p>•  Access  <br>•  Correction  <br>•  Deletion  <br>•  Data portability  </p><p> <br> <br> <br>AlzFocus does not sell personal information as defined under California law. </p><p>AlzFocus does not currently respond to browser “Do Not Track” signals. </p><p>California residents may submit verified privacy requests using the contact information listed <br>above. </p><p>California residents may also designate an authorized agent to submit privacy requests on their <br>behalf. </p><p>21. Consent and Assumption of Risk </p><p>By downloading, installing, accessing, or using AlzFocus, users: </p><p>•  Consent to the collection, use, processing, storage, and disclosure of information as </p><p>described in this Privacy Policy  </p><p>•  Acknowledge the inherent risks of digital storage, cloud systems, internet-based services, </p><p>and shared-access technologies  </p><p>•  Accept the possibility of data breaches, leaks, loss, corruption, delays, unauthorized </p><p>disclosure, or service interruptions  </p><p>•  Acknowledge that reminders and notifications may fail  <br>•  Agree not to rely on the Services for medical treatment, emergency response, or </p><p>healthcare decisions  </p><p>•  Acknowledge that shared users may retain or redistribute content outside the Services  <br>•  Assume responsibility for all content they upload, share, or manage within the Services  <br>•  Agree to use the Services at their own risk to the fullest extent permitted by law.</p>
+    <div class="doc-header">
+      <h2>Privacy Policy</h2>
+      <div class="date">Effective Date: May 24, 2026 &nbsp;·&nbsp; AlzFocus, LLC</div>
+    </div>
+    <div class="content-card">
+      <p>Privacy Policy for AlzFocus, LLC</p>
+<p>Effective Date: May 24, 2026</p>
+<p>Welcome to AlzFocus, LLC (“AlzFocus,” “we,” “our,” or “us”). This Privacy Policy describes</p>
+<p>how AlzFocus collects, uses, stores, processes, protects, and discloses information when users</p>
+<p>access or use the AlzFocus mobile application and related services (collectively, the “Services”).</p>
+<p>AlzFocus is designed to help users organize memories, photos, videos, schedules, reminders, and</p>
+<p>related personal content for themselves and individuals with whom they voluntarily share access.</p>
+<p>By downloading, installing, accessing, or using AlzFocus, you acknowledge that you have read,</p>
+<p>understood, and agreed to this Privacy Policy and consent to the collection, use, storage, and</p>
+<p>disclosure of information as described herein.</p>
+<h3>THIS IS A LEGALLY BINDING AGREEMENT. READ IT CAREFULLY. IF YOU DO NOT</h3>
+<h3>AGREE TO THESE TERMS, DO NOT DOWNLOAD, ACCESS, OR USE THE ALZFOCUS</h3>
+<h3>APPLICATION.</h3>
+<h2>1. Information We Collect</h2>
+<p>AlzFocus collects information voluntarily provided by users, along with limited technical and</p>
+<p>operational information necessary to provide, maintain, secure, and improve the Services.</p>
+<h2>1.1 User-Provided Information</h2>
+<p>Users may voluntarily upload, create, store, organize, or manage information within the Services,</p>
+<p>including but not limited to:</p>
+<ul><li>Photos and images</li><li>Videos</li><li>Memories and journal entries</li><li>Personal notes</li><li>Calendar events</li><li>Schedules and reminders</li><li>Names and profile information</li><li>Shared family content</li><li>Organizational and planning information</li></ul>
+<p>All information submitted to AlzFocus is entered solely at the discretion and responsibility of the</p>
+<p>user.</p>
+<p>AlzFocus does not independently verify the accuracy, completeness, legality, reliability, or</p>
+<p>validity of user-submitted information.</p>
+<p>Users acknowledge that information entered into the Services — including, reminders,</p>
+<p>caregiving notes, schedules, and shared content — may contain errors, omissions, inaccuracies,</p>
+<p>or outdated information.</p>
+<h2>1.2 Account and Registration Information</h2>
+<p>If account registration is enabled, AlzFocus may collect:</p>
+<ul><li>Full name</li><li>Email address</li><li>Username</li><li>Password</li><li>Age</li><li>Relationship Statuses</li><li>Authentication credentials</li><li>Subscription status</li><li>Account preferences</li></ul>
+<h2>1.3 Shared Access Information</h2>
+<p>AlzFocus may allow users to invite family members, caregivers, friends, or other individuals to</p>
+<p>access shared content and collaborative features on a send-accept basis.</p>
+<p>Shared users may be able to:</p>
+<ul><li>View shared content</li><li>Upload content</li><li>Edit reminders or schedules</li><li>Participate in collaborative caregiving features</li></ul>
+<p>Users are solely responsible for determining what information they share and with whom they</p>
+<p>share it.</p>
+<p>AlzFocus does not independently verify:</p>
+<ul><li>Familial relationships</li><li>Caregiver status</li><li>Guardianship</li></ul>
+<p>Identity accuracy</p>
+<ul><li></li><li>Legal authority</li><li>The legitimacy of invitations or invited participants</li></ul>
+<p>Users acknowledge that invited individuals may not be who they claim to be and that AlzFocus</p>
+<p>does not guarantee the identity, authority, trustworthiness, or intentions of any participant</p>
+<p>granted shared access.</p>
+<h2>1.4 Revocation of Shared Access</h2>
+<p>Users may revoke shared access permissions for family members, caregivers, friends, or other</p>
+<p>invited participants at any time through available account or sharing settings.</p>
+<p>When shared access is revoked, affected users may lose access to future synchronized content</p>
+<p>and updates associated with the shared account or shared materials. However, content that has</p>
+<p>already been accessed, downloaded, or stored by invited users may persist on their devices or</p>
+<p>accounts and may no longer be subject to control or deletion by AlzFocus.</p>
+<p>To the extent permitted by law, AlzFocus is not responsible for the independent retention,</p>
+<p>redistribution, or further sharing of content by invited users outside of the Services</p>
+<h2>1.5 In-App Purchases</h2>
+<p>AlzFocus may offer subscriptions or premium functionality through Apple’s In-App Purchase</p>
+<p>system.</p>
+<p>Payment transactions are processed directly by Apple. AlzFocus does not collect or store</p>
+<p>complete payment card or banking information.</p>
+<p>We may receive limited transaction-related information including:</p>
+<ul><li>Purchase confirmations</li><li>Subscription status</li><li>Transaction identifiers</li><li>Renewal status</li></ul>
+<p>Use of Apple’s payment systems is subject to Apple’s applicable terms and privacy practices.</p>
+<p>Subscriptions are automatically renewed unless canceled at least 48 hours before the end of the</p>
+<p>current billing period. Users may manage and cancel subscriptions through their Apple ID</p>
+<p>account settings.</p>
+<h2>1.6 Automatically Collected Information</h2>
+<p>When users access or use the Services, certain technical information may be collected</p>
+<p>automatically, including:</p>
+<ul><li>Device type and model</li><li>Operating system version</li><li>App version</li></ul>
+<p>IP address</p>
+<ul><li></li><li>Device identifiers</li><li>Crash reports</li><li>Diagnostic information</li><li>General usage analytics</li><li>Notification preferences</li></ul>
+<p>This information is collected solely for operational, security, maintenance, analytics, and</p>
+<p>improvement purposes.</p>
+<h2>2. How Information Is Collected</h2>
+<p>Information may be collected through:</p>
+<ul><li>User uploads and submissions</li><li>User interaction with app features</li><li>Device permissions granted by the user</li><li>Apple platform services</li><li>Diagnostic and analytics technologies</li><li>Subscription systems</li></ul>
+<h2>3. How We Use Information</h2>
+<p>AlzFocus may use collected information to:</p>
+<ul><li>Operate and maintain the Services</li><li>Store and organize user content</li><li>Enable collaborative sharing features</li><li>Synchronize information across devices</li><li>Deliver reminders and notifications</li></ul>
+<p>Improve functionality and performance</p>
+<ul><li></li><li>Monitor reliability and security</li><li>Respond to support inquiries</li><li>Process subscriptions and in-app purchases</li><li>Comply with legal obligations</li></ul>
+<h2>4. Health, Medication, and Medical</h2>
+<p>Disclaimer</p>
+<h3>IMPORTANT MEDICAL DISCLAIMER</h3>
+<h3>ALZFOCUS IS NOT A HEALTHCARE PROVIDER, MEDICAL DEVICE, EMERGENCY</h3>
+<h3>MONITORING SERVICE, PHARMACY SYSTEM, CLINICAL MONITORING SERVICE,</h3>
+<h3>DIAGNOSTIC TOOL, OR TREATMENT PLATFORM.</h3>
+<p>AlzFocus does not recommend or encourage the implementation of medical related data.</p>
+<p>AlzFocus is not a medical based app and does not confirm the validity and correctness of</p>
+<p>submitted medical related data. Any medical information submitted is done so with the user</p>
+<p>assuming all risk.</p>
+<p>AlzFocus:</p>
+<ul><li>Does not provide medical advice</li><li>Does not diagnose conditions</li><li>Does not prescribe medications</li><li>Does not monitor health conditions</li><li>Does not provide treatment recommendations</li><li>Does not prevent, cure, or treat diseases</li><li>Does not verify medication schedules or dosages</li><li>Does not verify the accuracy of user-entered medical information</li></ul>
+<p>The Services are not intended for any medical or medication purposes and are solely optional</p>
+<p>organizational and convenience tools.</p>
+<p>Users should always consult qualified physicians, pharmacists, caregivers, or other licensed</p>
+<p>healthcare professionals regarding medications, treatments, diagnoses, emergencies, or</p>
+<p>healthcare decisions.</p>
+<h2>4.1 NON – RECOMMENDED Medication Information</h2>
+<p>Implementation</p>
+<p>AlzFocus DOES NOT RECOMMEND THE IMPLEMENTATION OF ANY MEDICAL</p>
+<h3>INFORMATION</h3>
+<ul><li>Medication inputs entered by users may be incorrect, incomplete, outdated, dangerous, or</li></ul>
+<p>improperly configured</p>
+<ul><li>AlzFocus does not validate medication names, dosages, schedules, interactions, timing,</li></ul>
+<p>or medical appropriateness</p>
+<ul><li>Notifications may be delayed, duplicated, interrupted, malfunction, or never arrive</li><li>Users must not rely on AlzFocus for medication adherence, emergency care, medical</li></ul>
+<p>supervision, or life-sustaining activities</p>
+<p>AlzFocus does not recommend, encourage, or support reliance on medication reminder</p>
+<p>functionality for medical treatment purposes.</p>
+<p>Users assume all risks associated with entering, storing, viewing, sharing, or relying upon</p>
+<p>medication-related information within the Services.</p>
+<h2>4.2 Emergency Situations</h2>
+<p>AlzFocus is not monitored in real time and must not be used for:</p>
+<ul><li>Medical emergencies</li><li>Emergency response</li><li>Crisis intervention</li><li>Monitoring dangerous conditions</li><li>Time-sensitive healthcare decisions</li></ul>
+<p>If you believe someone is experiencing a medical emergency, contact emergency services or a</p>
+<p>licensed healthcare provider immediately.</p>
+<h2>4.3 No HIPAA Coverage</h2>
+<p>AlzFocus is not a “covered entity” or “business associate” under the Health Insurance Portability</p>
+<p>and Accountability Act (“HIPAA”) unless expressly stated otherwise in writing.</p>
+<p>Users should not assume that information stored in AlzFocus receives HIPAA protections.</p>
+<p>5 Apple Face ID and Device Biometric Authentication</p>
+<p>AlzFocus may support optional biometric authentication features provided through Apple iOS,</p>
+<p>including Face ID or Touch ID.</p>
+<p>These authentication features are provided and processed through Apple’s device-level biometric</p>
+<p>frameworks and security systems.</p>
+<p>Biometric authentication using Apple Face ID or Touch ID is processed locally by Apple on the</p>
+<p>user’s device.</p>
+<p>AlzFocus does not collect, receive, store, access, or retain:</p>
+<ul><li>Raw facial scans used by Apple Face ID</li><li>Apple biometric templates</li><li>Apple Secure Enclave biometric data</li><li>Fingerprint data used by Apple Touch ID</li></ul>
+<p>AlzFocus only receives confirmation from the operating system indicating whether</p>
+<p>authentication succeeded or failed.</p>
+<p>Users acknowledge and agree that:</p>
+<ul><li>Biometric authentication systems are not infallible</li><li>Authentication failures may occur</li><li>False positives or false negatives may occur</li><li>Unauthorized device access may still occur</li><li>Authorized users may occasionally be denied access</li><li>Device compromise, operating system issues, environmental conditions, or third-party</li></ul>
+<p>failures may impact authentication reliability</p>
+<p>Biometric authentication is provided solely as a convenience feature and is not guaranteed to</p>
+<p>prevent unauthorized access.</p>
+<p>Users remain responsible for securing their devices, credentials, and account access permissions.</p>
+<h2>6. User Content and Ownership</h2>
+<p>Users retain ownership of content uploaded to AlzFocus.</p>
+<p>However, users grant AlzFocus a limited license to host, process, store, synchronize, display, and</p>
+<p>transmit content solely as necessary to operate the Services.</p>
+<p>Users are solely responsible for:</p>
+<ul><li>The legality of uploaded content</li><li>Accuracy of submitted information</li><li>Permissions to share content</li><li>Sharing decisions</li><li>Managing invited-user access</li></ul>
+<p>Users may not upload content that:</p>
+<p>Infringes intellectual property or privacy rights</p>
+<ul><li>Violates applicable laws</li><li></li><li>Contains malicious software</li><li></li></ul>
+<p>Is fraudulent, abusive, harassing, defamatory, obscene, or unlawful</p>
+<p>AlzFocus may remove or restrict content where reasonably necessary to protect users, comply</p>
+<p>with law, or enforce policies.</p>
+<p>By uploading images containing facial imagery, users represent and warrant that they have</p>
+<p>obtained any legally required notice, authorization, or consent from affected individuals.</p>
+<h2>7. Shared Access Risks</h2>
+<p>Users acknowledge that shared-access functionality inherently involves privacy and security</p>
+<p>risks.</p>
+<p>Any invited participant may potentially:</p>
+<ul><li>View sensitive information</li><li>Download content</li><li>Retain screenshots or copies</li><li>Redistribute information outside the Services</li></ul>
+<p>Even after access is revoked, previously accessed content may remain stored on third-party</p>
+<p>devices.</p>
+<p>To the maximum extent permitted by law, AlzFocus is not responsible for misuse, redistribution,</p>
+<p>disclosure, retention, or unauthorized sharing of information by invited users or third parties.</p>
+<h2>8. Disclosure of Information</h2>
+<p>AlzFocus does not sell personal information for advertising purposes.</p>
+<p>Information may be disclosed only:</p>
+<ul><li>To service providers assisting operation of the Services</li><li>To comply with legal obligations</li><li>To protect rights, users, or security</li><li>During mergers, acquisitions, financing transactions, or business transfers</li></ul>
+<p>Service providers may include cloud hosting providers, security measures, analytics vendors,</p>
+<p>authentication providers, customer support tools, and notification delivery services.</p>
+<h2>9. Data Storage, Security, and Risk</h2>
+<p>Acknowledgment</p>
+<p>AlzFocus implements commercially reasonable administrative, technical, and organizational</p>
+<p>safeguards intended to protect information.</p>
+<p>However, users acknowledge and agree that:</p>
+<ul><li>No electronic system can be guaranteed fully secure</li><li>Unauthorized access may occur</li><li>Data breaches may occur</li><li>Data leaks may occur</li><li>Shared content may be exposed</li><li>Data may be corrupted, lost, deleted, intercepted, or unavailable</li><li>Cloud systems and third-party infrastructure providers may experience failures</li><li>Software bugs, synchronization issues, outages, or infrastructure failures may impact data</li></ul>
+<p>integrity or accessibility</p>
+<p>By downloading or using the Services, users knowingly assume and accept these risks.</p>
+<p>To the fullest extent permitted by law, AlzFocus disclaims liability arising from unauthorized</p>
+<p>access, breaches, leaks, data loss, corruption, deletion, transmission failures, authentication</p>
+<p>failures, or service interruptions.</p>
+<p>Users are responsible for maintaining independent backups of important information.</p>
+<p>Users are responsible for:</p>
+<ul><li>Maintaining the confidentiality of account credentials</li><li>Securing their devices</li><li>Managing shared-user permissions</li><li>Reviewing access granted to family members, caregivers, friends, or connected accounts</li></ul>
+<h2>9.1 Biometric Security Limitations</h2>
+<p>Users acknowledge that biometric authentication systems, including Apple Face ID or Touch ID,</p>
+<p>may be vulnerable to:</p>
+<ul><li>Unauthorized device access</li><li>Device compromise</li><li>Software vulnerabilities</li><li>Hardware failures</li><li>Third-party platform failures</li><li>Authentication inaccuracies</li></ul>
+<p>AlzFocus does not guarantee the security or reliability of biometric authentication systems and</p>
+<p>disclaims liability arising from unauthorized access related to biometric authentication</p>
+<p>functionality to the fullest extent permitted by law.</p>
+<p>In the event of a data security incident, AlzFocus may provide notifications as required by</p>
+<p>applicable law.</p>
+<h2>10. Notifications and Device Permissions</h2>
+<p>AlzFocus may request permissions for:</p>
+<ul><li>Notifications</li><li>Photos</li><li>Camera access</li><li>Calendar access</li><li>Storage access</li></ul>
+<p>Notifications and reminders are provided on a best-effort basis only.</p>
+<p>Delivery of notifications depends on numerous systems and conditions outside AlzFocus’s</p>
+<p>control, including:</p>
+<ul><li>Apple notification services</li><li>Device operating systems</li><li>Connectivity</li><li>Battery settings</li><li>Background refresh permissions</li><li>User settings</li><li>Cloud synchronization systems</li></ul>
+<p>Notifications are not guaranteed to be accurate, timely, or appear at all.</p>
+<h2>11. Data Retention and Deletion</h2>
+<p>AlzFocus retains information only as reasonably necessary to:</p>
+<ul><li>Provide the Services</li><li>Maintain accounts</li><li>Comply with legal obligations</li><li>Resolve disputes</li><li>Enforce agreements</li><li>Fulfill operating purposes</li></ul>
+<p>Users may request deletion of information subject to operational or legal retention requirements.</p>
+<p>Deleted information may temporarily persist in backups, caches, logs, or archived systems.</p>
+<h2>12. Analytics and Diagnostics</h2>
+<p>AlzFocus may use analytics and crash-reporting technologies to improve functionality,</p>
+<p>performance, reliability, and security.</p>
+<p>Collected analytics information may include:</p>
+<ul><li>Session activity</li><li>Error reports</li><li>Device characteristics</li><li>Feature interactions</li><li>Performance metrics</li></ul>
+<p>Analytics are used solely for internal operational purposes and not for advertising.</p>
+<p>User-uploaded photos, videos, and memory data are not used to train generalized artificial</p>
+<p>intelligence or advertising systems.</p>
+<h2>13. Children’s Privacy</h2>
+<p>AlzFocus is not intended for children under 13 years of age.</p>
+<p>We do not knowingly collect personal information from children under 13.</p>
+<p>If we discover such information has been collected, we may delete it.</p>
+<h2>14. International Users</h2>
+<p>Users accessing the Services outside the United States acknowledge that information may be</p>
+<p>transferred to and processed in the United States or other jurisdictions with different privacy</p>
+<p>laws.</p>
+<h2>15. User Rights and Choices</h2>
+<p>Depending on applicable law and jurisdiction, users may have the right to:</p>
+<ul><li>Access personal information</li><li>Request correction of inaccurate information</li><li>Request deletion of personal information</li><li>Request information regarding data practices</li><li>Withdraw permissions previously granted</li></ul>
+<p>Requests may be submitted using the contact information listed below.</p>
+<p>We may require verification of identity before fulfilling certain requests.</p>
+<h2>15.1 Account Deletion</h2>
+<p>Users may request deletion of their AlzFocus account and associated personal information at any</p>
+<p>time through in-app settings or by contacting support.</p>
+<p>Certain information may be retained where required for:</p>
+<ul><li>Legal compliance</li><li>Fraud prevention</li><li>Security purposes</li><li>Dispute resolution</li><li>Enforcement of agreements</li></ul>
+<p>Deletion requests will be processed within a reasonable timeframe consistent with applicable</p>
+<p>law.</p>
+<h2>16. Disclaimer of Warranties</h2>
+<h3>TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICES ARE PROVIDED</h3>
+<h3>“AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND.</h3>
+<h3>ALZFOCUS DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED,</h3>
+<h3>STATUTORY, OR OTHERWISE, INCLUDING WARRANTIES OF:</h3>
+<h3>•  MERCHANTABILITY</h3>
+<h3>•  FITNESS FOR A PARTICULAR PURPOSE</h3>
+<h3>•  NON-INFRINGEMENT</h3>
+<h3>•  ACCURACY</h3>
+<h3>•  RELIABILITY</h3>
+<h3>•  AVAILABILITY</h3>
+<h3>•  SECURITY</h3>
+<h3>•  ERROR-FREE OPERATION</h3>
+<h3>WE DO NOT GUARANTEE THAT:</h3>
+<h3>•  THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE</h3>
+<h3>•  DATA WILL NOT BE LOST OR CORRUPTED</h3>
+<h3>•  REMINDERS OR NOTIFICATIONS WILL FUNCTION PROPERLY</h3>
+<h3>•  SHARED CONTENT WILL REMAIN PRIVATE OR SECURE</h3>
+<h3>USE OF THE SERVICES IS AT YOUR SOLE RISK.</h3>
+<h2>17. Apple App Store Compliance</h2>
+<p>AlzFocus complies with applicable Apple App Store policies and requirements relating to:</p>
+<ul><li>User privacy</li><li>Data transparency</li><li>Consent requirements</li><li>Biometric authentication disclosures</li><li></li><li>Notification permissions</li><li>Account management</li><li>Permission disclosures</li></ul>
+<p>In-app purchases</p>
+<p>Users may also review Apple’s privacy practices through Apple’s platforms and settings.</p>
+<h2>18. Changes to This Privacy Policy</h2>
+<p>AlzFocus reserves the right to modify or update this Privacy Policy at any time.</p>
+<p>Updated policies may be posted within the app, on our website, or communicated through</p>
+<p>notifications or email.</p>
+<p>Continued use of the Services after changes become effective constitutes acceptance of the</p>
+<p>revised policy.</p>
+<h2>19. Contact Information</h2>
+<p>AlzFocus Support</p>
+<p>Email: AlzFocusApp@gmail.com</p>
+<p>Website: AlzFocus.com</p>
+<h2>20. California Privacy Notice</h2>
+<p>California residents may have additional rights under applicable law, including rights related to:</p>
+<ul><li>Access</li><li>Correction</li><li>Deletion</li><li>Data portability</li></ul>
+<p>AlzFocus does not sell personal information as defined under California law.</p>
+<p>AlzFocus does not currently respond to browser “Do Not Track” signals.</p>
+<p>California residents may submit verified privacy requests using the contact information listed</p>
+<p>above.</p>
+<p>California residents may also designate an authorized agent to submit privacy requests on their</p>
+<p>behalf.</p>
+<h2>21. Consent and Assumption of Risk</h2>
+<p>By downloading, installing, accessing, or using AlzFocus, users:</p>
+<ul><li>Consent to the collection, use, processing, storage, and disclosure of information as</li></ul>
+<p>described in this Privacy Policy</p>
+<ul><li>Acknowledge the inherent risks of digital storage, cloud systems, internet-based services,</li></ul>
+<p>and shared-access technologies</p>
+<ul><li>Accept the possibility of data breaches, leaks, loss, corruption, delays, unauthorized</li></ul>
+<p>disclosure, or service interruptions</p>
+<ul><li>Acknowledge that reminders and notifications may fail</li><li>Agree not to rely on the Services for medical treatment, emergency response, or</li></ul>
+<p>healthcare decisions</p>
+<ul><li>Acknowledge that shared users may retain or redistribute content outside the Services</li><li>Assume responsibility for all content they upload, share, or manage within the Services</li><li>Agree to use the Services at their own risk to the fullest extent permitted by law.</li></ul>
+    </div>
   </div>
+
+  <!-- TERMS OF USE -->
   <div id="terms" class="section">
-    <p>Terms of Use for AlzFocus, LLC </p><p>Effective Date: May 24, 2026 </p><p>Welcome to AlzFocus, LLC (“AlzFocus,” “Company,” “we,” “our,” or “us”). These Terms of <br>Use (“Terms”) govern your access to and use of the AlzFocus mobile application, website, <br>software, and related services (collectively, the “Services”). </p><p>By downloading, installing, accessing, registering for, or using the Services, you agree to be <br>legally bound by these Terms and our Privacy Policy. THIS IS A LEGALLY BINDING <br>AGREEMENT. READ IT CAREFULLY. IF YOU DO NOT AGREE TO THESE TERMS, DO <br>NOT DOWNLOAD, ACCESS, OR USE THE ALZFOCUS APPLICATION. </p><p>1. Eligibility </p><p>You must be at least 18 years old, or the age of majority in your jurisdiction, to use the Services. <br>By using AlzFocus, you represent and warrant that you have the legal authority to enter into <br>these Terms. </p><p>If you use the Services on behalf of another person, organization, or entity, you represent that <br>you are authorized to bind them to these Terms. </p><p>2. Description of Services </p><p>AlzFocus provides organizational, family collaboration, photo organization, scheduling, <br>reminder, and related digital content management tools. </p><p>The Services may include functionality related to: </p><p>•  Photos and videos  <br>•  Memory and journal organization <br>•  Calendars and reminders  <br>•  Shared family access  <br>•  Scheduling inputs  <br>•  Notifications and collaborative features <br>•  An intermediary link launching protocol directing users to third-party music providers </p><p>(Apple Music, Spotify) </p><p>The Services are provided solely for informational, organizational, and convenience purposes. </p><p> <br> <br>3. No Medical Services or Healthcare Advice </p><p>IMPORTANT MEDICAL DISCLAIMER:  </p><p>AlzFocus is not: </p><p>•  A healthcare provider  <br>•  A medical device  <br>•  An emergency monitoring service  <br>•  A pharmacy system  <br>•  A diagnostic tool  <br>•  A treatment platform  <br>•  A crisis response service  </p><p>AlzFocus does not provide: </p><p>•  Medical advice  <br>•  Diagnoses  <br>•  Medication recommendations  <br>•  Treatment plans  <br>•  Emergency monitoring  <br>•  Healthcare supervision  </p><p>Any (NON – RECOMMENDED) medical, medication, caregiving, or health-related information <br>entered into the Services is user-generated and may be inaccurate, incomplete, outdated, <br>dangerous, or unreliable. </p><p>•  The Onus of Care: The entire burden, oversight, and monitoring of care logistics remain <br>exclusively with the account owner and their chosen care circle. </p><p>•  Notification Failures: You explicitly acknowledge that routine notifications, calendar <br>triggers, and "Good Times" memory alerts may delay, malfunction, or fail to deliver entirely due <br>to network drops, OS bugs, background refresh limits, server interruptions, and other issues. </p><p>•  No Medical Reliance: You must never rely on AlzFocus for critical health tasks, emergency <br>response, life-sustaining routines, or medication adherence. </p><p>If you believe someone is experiencing a medical emergency, call emergency services <br>immediately. </p><p>4. User Accounts </p><p> <br> <br>To access certain features, you may be required to create an account. </p><p>You agree to: </p><p>•  Provide accurate information  <br>•  Maintain the security of your credentials  <br>•  Keep your login information confidential  <br>•  Notify us promptly of unauthorized account access  </p><p>You are solely responsible for all activity occurring under your account. </p><p>We reserve the right to suspend or terminate accounts that violate these Terms or applicable law. </p><p>5. Shared Access and Collaborative Features </p><p>AlzFocus may allow users to invite family members, friends, or others to access shared content <br>and collaborative tools. </p><p>You acknowledge and agree that: </p><p>•  You are solely responsible for deciding what information to share  <br>Invited users may retain screenshots, copies, downloads, or redistributed content  <br>• <br>•  AlzFocus does not verify any identities, relationships, guardianship, or authority of </p><p>shared users  </p><p>•  Shared users may not be who they claim to be  </p><p>To the fullest extent permitted by law, AlzFocus is not responsible for misuse, disclosure, <br>redistribution, or retention of shared information by third parties. </p><p>6. User Content </p><p>You retain ownership of content you upload or submit through the Services (“User Content”). </p><p>By uploading User Content, you grant AlzFocus a limited, non-exclusive, worldwide license to <br>host, process, store, reproduce, synchronize, display, and transmit such content solely as <br>necessary to operate and improve the Services. </p><p>You are solely responsible for: </p><p>•  The legality of your User Content  <br>•  Accuracy of submitted information  </p><p> <br> <br>•  Obtaining permissions or consents from individuals appearing in uploaded content  <br>•  Ensuring you have rights to upload and share content  </p><p>You may not upload content that: </p><p>Infringes intellectual property or privacy rights  </p><p>•  Violates laws or regulations  <br>• <br>•  Contains malware or malicious code  <br>• </p><p>Is fraudulent, abusive, defamatory, obscene, or unlawful  </p><p>We reserve the right to remove or restrict content at our discretion. </p><p>7. Third-Party Music Intermediary Disclosures </p><p>The music launcher acts strictly as an intermediary protocol link. AlzFocus does not host, <br>stream, license, or store copyright audio files. The app merely triggers deep-links to external <br>providers (e.g., Apple Music, Spotify). You must maintain independent, active, paid <br>subscriptions with those platforms. AlzFocus is not liable for structural changes, API breakages, <br>or content availability policies enacted by those external platforms </p><p>8. Apple Face ID or Touch ID Sign-In  </p><p>Apple Face ID and Touch ID </p><p>AlzFocus may support Apple-provided biometric authentication features such as Face ID or <br>Touch ID. </p><p>You acknowledge that: </p><p>•  Biometric authentication systems are not infallible  <br>•  Unauthorized access may still occur  <br>•  Authentication failures and inaccuracies may occur  <br>•  AlzFocus does not collect or store Apple biometric templates or raw biometric scans  </p><p>Biometric authentication is provided solely as a convenience feature. </p><p>9. Subscriptions and In-App Purchases </p><p> <br> <br> <br>Certain features may require paid subscriptions or purchases through Apple’s In-App Purchase <br>system. </p><p>You acknowledge and agree that: </p><p>•  Payments are processed by Apple, not AlzFocus  <br>•  Subscription billing, renewals, cancellations, and refunds are governed by Apple’s </p><p>policies  </p><p>•  Subscriptions may automatically renew unless canceled through your Apple account </p><p>settings  </p><p>AlzFocus reserves the right to modify pricing, subscription features, or service offerings at any <br>time. </p><p>10. Notifications and Reminder Limitations </p><p>Notifications and reminders are provided on a best-effort basis only. </p><p>You acknowledge that reminders may fail due to: </p><p>•  Device settings  <br>•  Connectivity failures  <br>•  Cloud synchronization delays  <br>•  Operating system limitations  <br>•  Battery-saving settings  <br>•  Third-party infrastructure failures  </p><p>AlzFocus does not guarantee that notifications or reminders will be delivered accurately or <br>timely. </p><p>You must not rely on reminders for medical adherence, emergency care, or life-sustaining <br>activities. </p><p>11. Privacy </p><p>Your use of the Services is also governed by our Privacy Policy, which explains how we collect, <br>use, store, and disclose information. </p><p>By using the Services, you consent to our data practices described in the Privacy Policy. </p><p> <br> <br> <br>12. Data Security and Risk Acknowledgment </p><p>While AlzFocus implements commercially reasonable safeguards, you acknowledge and agree <br>that: </p><p>•  No system can be guaranteed fully secure  <br>•  Unauthorized access, breaches, leaks, corruption, or data loss may occur  <br>•  Cloud and third-party systems may fail  <br>•  Data may become unavailable or deleted  </p><p>You assume all risks associated with storing, uploading, sharing, or managing information <br>through the Services. </p><p>You are responsible for maintaining independent backups of important information. </p><p>13. Acceptable Use </p><p>You agree not to: </p><p>Interfere with operation or security  </p><p>•  Use the Services unlawfully  <br>•  Attempt unauthorized access to systems or accounts  <br>• <br>•  Upload malicious code or harmful content  <br>•  Reverse engineer or exploit the Services  <br>•  Use the Services to harass, abuse, or violate rights of others  </p><p>We reserve the right to investigate violations and take appropriate action, including suspension <br>or termination. </p><p>14. Intellectual Property </p><p>The Services, including software, designs, logos, trademarks, text, graphics, and functionality, <br>are owned by AlzFocus or its licensors and are protected by intellectual property laws. </p><p>Except as expressly permitted, you may not reproduce, distribute, modify, or exploit any portion <br>of the Services without prior written consent. </p><p>15. Third-Party Services </p><p> <br> <br> <br>The Services may rely on third-party platforms or services, including: </p><p>•  Apple iOS services  <br>•  Apple Push Notification services  <br>•  Cloud hosting providers  <br>•  Analytics providers  <br>•  Device operating systems  </p><p>AlzFocus is not responsible for third-party services, outages, policies, functionality, or security <br>practices. </p><p>Your use of third-party services may be subject to separate terms and policies. </p><p>16. Disclaimer of Warranties </p><p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICES ARE PROVIDED <br>“AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND. </p><p>ALZFOCUS DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, <br>STATUTORY, OR OTHERWISE, INCLUDING WARRANTIES OF: </p><p>•  MERCHANTABILITY  <br>•  FITNESS FOR A PARTICULAR PURPOSE  <br>•  NON-INFRINGEMENT  <br>•  ACCURACY  <br>•  RELIABILITY  <br>•  AVAILABILITY  <br>•  SECURITY  <br>•  ERROR-FREE OPERATION  </p><p>WE DO NOT GUARANTEE THAT: </p><p>•  THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE  <br>•  DATA WILL NOT BE LOST OR CORRUPTED  <br>•  REMINDERS OR NOTIFICATIONS WILL FUNCTION PROPERLY  <br>•  SHARED CONTENT WILL REMAIN PRIVATE OR SECURE  </p><p>USE OF THE SERVICES IS AT YOUR SOLE RISK. </p><p>17. Limitation of Liability </p><p> <br> <br>TO THE FULLEST EXTENT PERMITTED BY LAW, ALZFOCUS AND ITS OWNERS, <br>OFFICERS, EMPLOYEES, CONTRACTORS, AFFILIATES, AND AGENTS SHALL NOT <br>BE LIABLE FOR ANY: </p><p>INDIRECT  <br>INCIDENTAL  </p><p>• <br>• <br>•  SPECIAL  <br>•  CONSEQUENTIAL  <br>•  EXEMPLARY DAMAGES <br>•  CONSEQUENTIAL <br>•  PUNITIVE DAMAGES  </p><p>INCLUDING DAMAGES FOR: </p><p>•  DATA LOSS  <br>•  PRIVACY &amp; CYBER BREACHES  <br>•  COGNITIVE REGRESSION <br>•  CAREGIVING ERRORS  <br>•  MISSED REMINDERS &amp; CALENDAR NOTIFICATIONS <br>•  SERVICE INTERRUPTIONS  <br>•  UNAUTHORIZED ACCESS  <br>•  LOST PROFITS  <br>•  PERSONAL INJURY  <br>•  WRONGFUL DEATH <br>•  EMOTIONAL DISTRESS  <br>•  APP MATERIAL ERASURES ARISING FROM YOUR USE OF THE SERVICES </p><p>ARISING FROM OR RELATED TO YOUR USE OF THE SERVICES. </p><p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, ALZFOCUS’S TOTAL LIABILITY <br>SHALL NOT EXCEED THE GREATER OF: </p><p>1.  THE AMOUNT YOU PAID TO ALZFOCUS IN THE PRECEDING TWELVE (12) </p><p>MONTHS; OR  </p><p>2.  ONE HUNDRED U.S. DOLLARS ($100).  </p><p>18. Indemnification </p><p>You agree to defend, indemnify, and hold harmless AlzFocus and its affiliates, officers, <br>employees, contractors, and agents from and against any claims, liabilities, damages, losses, <br>costs, or expenses arising from: </p><p>•  Your use of the Services  <br>•  Your User Content  </p><p> <br>•  Your violation of these Terms  <br>•  Your violation of any law or third-party rights  <br>•  Shared-access or caregiving disputes  </p><p>19. Termination </p><p>We reserve the right to suspend, restrict, or terminate access to the Services at any time, with or <br>without notice, for any reason. </p><p>You may stop using the Services at any time. </p><p>Sections intended to survive termination shall remain in effect after termination. </p><p>20. Changes to Terms </p><p>AlzFocus may modify these Terms at any time. </p><p>Updated Terms may be posted within the app, on our website, or communicated through email or <br>notifications. </p><p>Continued use of the Services after changes become effective constitutes acceptance of the <br>revised Terms. </p><p>21. Governing Law </p><p>These Terms shall be governed by and construed in accordance with the laws of the State of New <br>York, without regard to conflict of law principles. </p><p>Any disputes arising from these Terms or the Services shall be resolved exclusively in the state <br>or federal courts located in New York, and you consent to their jurisdiction. </p><p>22. Severability </p><p>If any provision of these Terms is found unenforceable or invalid, the remaining provisions shall <br>remain in full force and effect. </p><p> <br> <br> <br> <br>23. Entire Agreement </p><p>These Terms, together with the Privacy Policy and any additional policies referenced herein, <br>constitute the entire agreement between you and AlzFocus regarding the Services. </p><p>24. Contact Information </p><p>AlzFocus Support <br>Email: AlzFocusApp@gmail.com <br>Website: AlzFocus.com</p>
+    <div class="doc-header">
+      <h2>Terms of Use</h2>
+      <div class="date">Effective Date: May 24, 2026 &nbsp;·&nbsp; AlzFocus, LLC</div>
+    </div>
+    <div class="content-card">
+      <p>Terms of Use for AlzFocus, LLC</p>
+<p>Effective Date: May 24, 2026</p>
+<p>Welcome to AlzFocus, LLC (“AlzFocus,” “Company,” “we,” “our,” or “us”). These Terms of</p>
+<p>Use (“Terms”) govern your access to and use of the AlzFocus mobile application, website,</p>
+<p>software, and related services (collectively, the “Services”).</p>
+<p>By downloading, installing, accessing, registering for, or using the Services, you agree to be</p>
+<p>legally bound by these Terms and our Privacy Policy. THIS IS A LEGALLY BINDING</p>
+<h3>AGREEMENT. READ IT CAREFULLY. IF YOU DO NOT AGREE TO THESE TERMS, DO</h3>
+<h3>NOT DOWNLOAD, ACCESS, OR USE THE ALZFOCUS APPLICATION.</h3>
+<h2>1. Eligibility</h2>
+<p>You must be at least 18 years old, or the age of majority in your jurisdiction, to use the Services.</p>
+<p>By using AlzFocus, you represent and warrant that you have the legal authority to enter into</p>
+<p>these Terms.</p>
+<p>If you use the Services on behalf of another person, organization, or entity, you represent that</p>
+<p>you are authorized to bind them to these Terms.</p>
+<h2>2. Description of Services</h2>
+<p>AlzFocus provides organizational, family collaboration, photo organization, scheduling,</p>
+<p>reminder, and related digital content management tools.</p>
+<p>The Services may include functionality related to:</p>
+<ul><li>Photos and videos</li><li>Memory and journal organization</li><li>Calendars and reminders</li><li>Shared family access</li><li>Scheduling inputs</li><li>Notifications and collaborative features</li><li>An intermediary link launching protocol directing users to third-party music providers</li></ul>
+<p>(Apple Music, Spotify)</p>
+<p>The Services are provided solely for informational, organizational, and convenience purposes.</p>
+<h2>3. No Medical Services or Healthcare Advice</h2>
+<h3>IMPORTANT MEDICAL DISCLAIMER:</h3>
+<p>AlzFocus is not:</p>
+<ul><li>A healthcare provider</li><li>A medical device</li><li>An emergency monitoring service</li><li>A pharmacy system</li><li>A diagnostic tool</li><li>A treatment platform</li><li>A crisis response service</li></ul>
+<p>AlzFocus does not provide:</p>
+<ul><li>Medical advice</li><li>Diagnoses</li><li>Medication recommendations</li><li>Treatment plans</li><li>Emergency monitoring</li><li>Healthcare supervision</li></ul>
+<p>Any (NON – RECOMMENDED) medical, medication, caregiving, or health-related information</p>
+<p>entered into the Services is user-generated and may be inaccurate, incomplete, outdated,</p>
+<p>dangerous, or unreliable.</p>
+<ul><li>The Onus of Care: The entire burden, oversight, and monitoring of care logistics remain</li></ul>
+<p>exclusively with the account owner and their chosen care circle.</p>
+<ul><li>Notification Failures: You explicitly acknowledge that routine notifications, calendar</li></ul>
+<p>triggers, and "Good Times" memory alerts may delay, malfunction, or fail to deliver entirely due</p>
+<p>to network drops, OS bugs, background refresh limits, server interruptions, and other issues.</p>
+<ul><li>No Medical Reliance: You must never rely on AlzFocus for critical health tasks, emergency</li></ul>
+<p>response, life-sustaining routines, or medication adherence.</p>
+<p>If you believe someone is experiencing a medical emergency, call emergency services</p>
+<p>immediately.</p>
+<h2>4. User Accounts</h2>
+<p>To access certain features, you may be required to create an account.</p>
+<p>You agree to:</p>
+<ul><li>Provide accurate information</li><li>Maintain the security of your credentials</li><li>Keep your login information confidential</li><li>Notify us promptly of unauthorized account access</li></ul>
+<p>You are solely responsible for all activity occurring under your account.</p>
+<p>We reserve the right to suspend or terminate accounts that violate these Terms or applicable law.</p>
+<h2>5. Shared Access and Collaborative Features</h2>
+<p>AlzFocus may allow users to invite family members, friends, or others to access shared content</p>
+<p>and collaborative tools.</p>
+<p>You acknowledge and agree that:</p>
+<ul><li>You are solely responsible for deciding what information to share</li></ul>
+<p>Invited users may retain screenshots, copies, downloads, or redistributed content</p>
+<ul><li></li><li>AlzFocus does not verify any identities, relationships, guardianship, or authority of</li></ul>
+<p>shared users</p>
+<ul><li>Shared users may not be who they claim to be</li></ul>
+<p>To the fullest extent permitted by law, AlzFocus is not responsible for misuse, disclosure,</p>
+<p>redistribution, or retention of shared information by third parties.</p>
+<h2>6. User Content</h2>
+<p>You retain ownership of content you upload or submit through the Services (“User Content”).</p>
+<p>By uploading User Content, you grant AlzFocus a limited, non-exclusive, worldwide license to</p>
+<p>host, process, store, reproduce, synchronize, display, and transmit such content solely as</p>
+<p>necessary to operate and improve the Services.</p>
+<p>You are solely responsible for:</p>
+<ul><li>The legality of your User Content</li><li>Accuracy of submitted information</li></ul>
+<ul><li>Obtaining permissions or consents from individuals appearing in uploaded content</li><li>Ensuring you have rights to upload and share content</li></ul>
+<p>You may not upload content that:</p>
+<p>Infringes intellectual property or privacy rights</p>
+<ul><li>Violates laws or regulations</li><li></li><li>Contains malware or malicious code</li><li></li></ul>
+<p>Is fraudulent, abusive, defamatory, obscene, or unlawful</p>
+<p>We reserve the right to remove or restrict content at our discretion.</p>
+<h2>7. Third-Party Music Intermediary Disclosures</h2>
+<p>The music launcher acts strictly as an intermediary protocol link. AlzFocus does not host,</p>
+<p>stream, license, or store copyright audio files. The app merely triggers deep-links to external</p>
+<p>providers (e.g., Apple Music, Spotify). You must maintain independent, active, paid</p>
+<p>subscriptions with those platforms. AlzFocus is not liable for structural changes, API breakages,</p>
+<p>or content availability policies enacted by those external platforms</p>
+<h2>8. Apple Face ID or Touch ID Sign-In</h2>
+<p>Apple Face ID and Touch ID</p>
+<p>AlzFocus may support Apple-provided biometric authentication features such as Face ID or</p>
+<p>Touch ID.</p>
+<p>You acknowledge that:</p>
+<ul><li>Biometric authentication systems are not infallible</li><li>Unauthorized access may still occur</li><li>Authentication failures and inaccuracies may occur</li><li>AlzFocus does not collect or store Apple biometric templates or raw biometric scans</li></ul>
+<p>Biometric authentication is provided solely as a convenience feature.</p>
+<h2>9. Subscriptions and In-App Purchases</h2>
+<p>Certain features may require paid subscriptions or purchases through Apple’s In-App Purchase</p>
+<p>system.</p>
+<p>You acknowledge and agree that:</p>
+<ul><li>Payments are processed by Apple, not AlzFocus</li><li>Subscription billing, renewals, cancellations, and refunds are governed by Apple’s</li></ul>
+<p>policies</p>
+<ul><li>Subscriptions may automatically renew unless canceled through your Apple account</li></ul>
+<p>settings</p>
+<p>AlzFocus reserves the right to modify pricing, subscription features, or service offerings at any</p>
+<p>time.</p>
+<h2>10. Notifications and Reminder Limitations</h2>
+<p>Notifications and reminders are provided on a best-effort basis only.</p>
+<p>You acknowledge that reminders may fail due to:</p>
+<ul><li>Device settings</li><li>Connectivity failures</li><li>Cloud synchronization delays</li><li>Operating system limitations</li><li>Battery-saving settings</li><li>Third-party infrastructure failures</li></ul>
+<p>AlzFocus does not guarantee that notifications or reminders will be delivered accurately or</p>
+<p>timely.</p>
+<p>You must not rely on reminders for medical adherence, emergency care, or life-sustaining</p>
+<p>activities.</p>
+<h2>11. Privacy</h2>
+<p>Your use of the Services is also governed by our Privacy Policy, which explains how we collect,</p>
+<p>use, store, and disclose information.</p>
+<p>By using the Services, you consent to our data practices described in the Privacy Policy.</p>
+<h2>12. Data Security and Risk Acknowledgment</h2>
+<p>While AlzFocus implements commercially reasonable safeguards, you acknowledge and agree</p>
+<p>that:</p>
+<ul><li>No system can be guaranteed fully secure</li><li>Unauthorized access, breaches, leaks, corruption, or data loss may occur</li><li>Cloud and third-party systems may fail</li><li>Data may become unavailable or deleted</li></ul>
+<p>You assume all risks associated with storing, uploading, sharing, or managing information</p>
+<p>through the Services.</p>
+<p>You are responsible for maintaining independent backups of important information.</p>
+<h2>13. Acceptable Use</h2>
+<p>You agree not to:</p>
+<p>Interfere with operation or security</p>
+<ul><li>Use the Services unlawfully</li><li>Attempt unauthorized access to systems or accounts</li><li></li><li>Upload malicious code or harmful content</li><li>Reverse engineer or exploit the Services</li><li>Use the Services to harass, abuse, or violate rights of others</li></ul>
+<p>We reserve the right to investigate violations and take appropriate action, including suspension</p>
+<p>or termination.</p>
+<h2>14. Intellectual Property</h2>
+<p>The Services, including software, designs, logos, trademarks, text, graphics, and functionality,</p>
+<p>are owned by AlzFocus or its licensors and are protected by intellectual property laws.</p>
+<p>Except as expressly permitted, you may not reproduce, distribute, modify, or exploit any portion</p>
+<p>of the Services without prior written consent.</p>
+<h2>15. Third-Party Services</h2>
+<p>The Services may rely on third-party platforms or services, including:</p>
+<ul><li>Apple iOS services</li><li>Apple Push Notification services</li><li>Cloud hosting providers</li><li>Analytics providers</li><li>Device operating systems</li></ul>
+<p>AlzFocus is not responsible for third-party services, outages, policies, functionality, or security</p>
+<p>practices.</p>
+<p>Your use of third-party services may be subject to separate terms and policies.</p>
+<h2>16. Disclaimer of Warranties</h2>
+<h3>TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICES ARE PROVIDED</h3>
+<h3>“AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND.</h3>
+<h3>ALZFOCUS DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED,</h3>
+<h3>STATUTORY, OR OTHERWISE, INCLUDING WARRANTIES OF:</h3>
+<h3>•  MERCHANTABILITY</h3>
+<h3>•  FITNESS FOR A PARTICULAR PURPOSE</h3>
+<h3>•  NON-INFRINGEMENT</h3>
+<h3>•  ACCURACY</h3>
+<h3>•  RELIABILITY</h3>
+<h3>•  AVAILABILITY</h3>
+<h3>•  SECURITY</h3>
+<h3>•  ERROR-FREE OPERATION</h3>
+<h3>WE DO NOT GUARANTEE THAT:</h3>
+<h3>•  THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE</h3>
+<h3>•  DATA WILL NOT BE LOST OR CORRUPTED</h3>
+<h3>•  REMINDERS OR NOTIFICATIONS WILL FUNCTION PROPERLY</h3>
+<h3>•  SHARED CONTENT WILL REMAIN PRIVATE OR SECURE</h3>
+<h3>USE OF THE SERVICES IS AT YOUR SOLE RISK.</h3>
+<h2>17. Limitation of Liability</h2>
+<h3>TO THE FULLEST EXTENT PERMITTED BY LAW, ALZFOCUS AND ITS OWNERS,</h3>
+<h3>OFFICERS, EMPLOYEES, CONTRACTORS, AFFILIATES, AND AGENTS SHALL NOT</h3>
+<h3>BE LIABLE FOR ANY:</h3>
+<h3>INDIRECT</h3>
+<h3>INCIDENTAL</h3>
+<ul><li></li><li></li><li>SPECIAL</li><li>CONSEQUENTIAL</li><li>EXEMPLARY DAMAGES</li><li>CONSEQUENTIAL</li><li>PUNITIVE DAMAGES</li></ul>
+<h3>INCLUDING DAMAGES FOR:</h3>
+<h3>•  DATA LOSS</h3>
+<h3>•  PRIVACY & CYBER BREACHES</h3>
+<h3>•  COGNITIVE REGRESSION</h3>
+<h3>•  CAREGIVING ERRORS</h3>
+<h3>•  MISSED REMINDERS & CALENDAR NOTIFICATIONS</h3>
+<h3>•  SERVICE INTERRUPTIONS</h3>
+<h3>•  UNAUTHORIZED ACCESS</h3>
+<h3>•  LOST PROFITS</h3>
+<h3>•  PERSONAL INJURY</h3>
+<h3>•  WRONGFUL DEATH</h3>
+<h3>•  EMOTIONAL DISTRESS</h3>
+<h3>•  APP MATERIAL ERASURES ARISING FROM YOUR USE OF THE SERVICES</h3>
+<h3>ARISING FROM OR RELATED TO YOUR USE OF THE SERVICES.</h3>
+<h3>TO THE MAXIMUM EXTENT PERMITTED BY LAW, ALZFOCUS’S TOTAL LIABILITY</h3>
+<h3>SHALL NOT EXCEED THE GREATER OF:</h3>
+<h2>1.  THE AMOUNT YOU PAID TO ALZFOCUS IN THE PRECEDING TWELVE (12)</h2>
+<h3>MONTHS; OR</h3>
+<h2>2.  ONE HUNDRED U.S. DOLLARS ($100).</h2>
+<h2>18. Indemnification</h2>
+<p>You agree to defend, indemnify, and hold harmless AlzFocus and its affiliates, officers,</p>
+<p>employees, contractors, and agents from and against any claims, liabilities, damages, losses,</p>
+<p>costs, or expenses arising from:</p>
+<ul><li>Your use of the Services</li><li>Your User Content</li></ul>
+<ul><li>Your violation of these Terms</li><li>Your violation of any law or third-party rights</li><li>Shared-access or caregiving disputes</li></ul>
+<h2>19. Termination</h2>
+<p>We reserve the right to suspend, restrict, or terminate access to the Services at any time, with or</p>
+<p>without notice, for any reason.</p>
+<p>You may stop using the Services at any time.</p>
+<p>Sections intended to survive termination shall remain in effect after termination.</p>
+<h2>20. Changes to Terms</h2>
+<p>AlzFocus may modify these Terms at any time.</p>
+<p>Updated Terms may be posted within the app, on our website, or communicated through email or</p>
+<p>notifications.</p>
+<p>Continued use of the Services after changes become effective constitutes acceptance of the</p>
+<p>revised Terms.</p>
+<h2>21. Governing Law</h2>
+<p>These Terms shall be governed by and construed in accordance with the laws of the State of New</p>
+<p>York, without regard to conflict of law principles.</p>
+<p>Any disputes arising from these Terms or the Services shall be resolved exclusively in the state</p>
+<p>or federal courts located in New York, and you consent to their jurisdiction.</p>
+<h2>22. Severability</h2>
+<p>If any provision of these Terms is found unenforceable or invalid, the remaining provisions shall</p>
+<p>remain in full force and effect.</p>
+<h2>23. Entire Agreement</h2>
+<p>These Terms, together with the Privacy Policy and any additional policies referenced herein,</p>
+<p>constitute the entire agreement between you and AlzFocus regarding the Services.</p>
+<h2>24. Contact Information</h2>
+<p>AlzFocus Support</p>
+<p>Email: AlzFocusApp@gmail.com</p>
+<p>Website: AlzFocus.com</p>
+    </div>
   </div>
+
 </div>
+
 <footer>
-  &copy; 2026 AlzFocus, LLC. All rights reserved.<br>
-  Contact: alzfocusapp@gmail.com
+  <p>&copy; 2026 AlzFocus, LLC. All rights reserved.</p>
+  <br>
+  <span class="badge">📧 alzfocusapp@gmail.com</span>
+  <span class="badge">🔒 Secured by AWS</span>
+  <span class="badge">📱 Available on App Store</span>
+  <br><br>
+  <p style="font-size:11px; color:#bbb;">AlzFocus does not provide medical advice. Contact your physician for medical concerns.</p>
 </footer>
+
 <script>
 function show(id, el) {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-  document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   el.classList.add('active');
-  return false;
+  window.scrollTo(0, 0);
 }
 </script>
 </body>
